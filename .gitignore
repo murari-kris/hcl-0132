@@ -1,0 +1,20 @@
+# Java / Maven
+backend/target/
+target/
+.idea/
+*.iml
+
+# Node.js
+node_modules/
+frontend/hcl-0132/
+
+# Environment files and secrets
+.env*
+!.env.example
+
+# Build output
+dist/
+coverage/
+
+# Logs
+*.log
